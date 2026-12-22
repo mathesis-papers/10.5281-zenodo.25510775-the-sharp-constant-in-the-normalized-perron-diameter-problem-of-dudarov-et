@@ -5,13 +5,15 @@
 Paths answer the printed Problem of Dudarov et al. (arXiv:2307.04740v1, §2.3, p. 6) negatively because the mean of a unit vector tends to zero. For the normalization of their Theorems 10 and 11, let S be the sum of the positive unit distance Perron vector on n vertices. Over graphs of diameter d, the infimum of 2S²/n − 1 is asymptotic to √(3/d). We bound the slack in the triangle inequality and construct cliques with distant groups of leaves.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25510776](https://doi.org/10.5281/zenodo.25510776)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25510775](https://doi.org/10.5281/zenodo.25510775)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [dudarov-et-al-2023-perron-diameter-normalization](https://mathesis-omega-research.apps.chrono-ai.fun/papers/dudarov-et-al-2023-perron-diameter-normalization?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The sharp constant in the normalized Perron diameter problem of Dudarov et al.. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/dudarov-et-al-2023-perron-diameter-normalization?version=1
+Haobo Ma, Wenlin Zhang (2026). The sharp constant in the normalized Perron diameter problem of Dudarov et al.. Mathesis, version 1. https://doi.org/10.5281/zenodo.25510776
 
 ## Statement progress
 
