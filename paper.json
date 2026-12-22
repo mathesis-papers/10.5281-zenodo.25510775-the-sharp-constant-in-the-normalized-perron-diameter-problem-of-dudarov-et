@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 80348,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "5bb6351fe290866fd5e2c79893620421baa0d702ad59372fcec112c8d6231e0f",
+      "sha256": "5bb6351fe290866fd5e2c79893620421baa0d702ad59372fcec112c8d6231e0f"
+    },
+    "source": {
+      "bytes": 7048,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7ea9e353996b91d6c7c3772199797697dcf8d3a65d3447196416eb5a814b99be",
+      "sha256": "7ea9e353996b91d6c7c3772199797697dcf8d3a65d3447196416eb5a814b99be"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Paths answer the printed Problem of Dudarov et al. (arXiv:2307.04740v1, §2.3, p. 6) negatively because the mean of a unit vector tends to zero. For the normalization of their Theorems 10 and 11, let S be the sum of the positive unit distance Perron vector on n vertices. Over graphs of diameter d, the infimum of 2S²/n − 1 is asymptotic to √(3/d). We bound the slack in the triangle inequality and construct cliques with distant groups of leaves.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "5632aaa476b7ed9ff6e633803fd279c6d14da78a",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/PrintedNormalization.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 80348,
+      "sha256": "5bb6351fe290866fd5e2c79893620421baa0d702ad59372fcec112c8d6231e0f",
+      "url": "/api/v1/collected-papers/dudarov-et-al-2023-perron-diameter-normalization/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T02:40:24.456196878Z",
+    "record": "dudarov-et-al-2023-perron-diameter-normalization",
+    "repository_name": "10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et",
+    "source": {
+      "bytes": 7048,
+      "sha256": "7ea9e353996b91d6c7c3772199797697dcf8d3a65d3447196416eb5a814b99be",
+      "url": "/api/v1/collected-papers/dudarov-et-al-2023-perron-diameter-normalization/files/source?version=1"
+    },
+    "title": "The sharp constant in the normalized Perron diameter problem of Dudarov et al.",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T02:40:24.456196878Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "dudarov-et-al-2023-perron-diameter-normalization"
+  }
+}

@@ -1,0 +1,341 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The sharp constant in the normalized Perron diameter problem of Dudarov et al.},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Graph distance matrices; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The sharp constant in the normalized Perron\\ diameter problem of Dudarov et al.}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Paths answer the printed Problem of Dudarov et al.\ (arXiv:2307.04740v1,
+\S2.3, p.~6) negatively because the mean of a unit vector tends to zero.
+For the normalization of their Theorems 10 and 11, let $S$ be the sum of
+the positive unit distance Perron vector on $n$ vertices.
+Over graphs of diameter $d$, the infimum of $2S^2/n-1$ is asymptotic
+to $\sqrt{3/d}$. We bound the slack in the triangle inequality and
+construct cliques with distant groups of leaves.
+\end{abstract}
+
+
+\section{The two normalizations}
+Let $G$ with vertex set $V$ be a finite connected simple graph of order $n$ and diameter $d$.
+Write $D_{ij}$ for the shortest path distance from $i$ to $j$.
+Let $v$ be the nonnegative Euclidean unit eigenvector of $D$ at its
+largest eigenvalue $\lambda$, and put $S=\langle v,\mathbf1\rangle$,
+where $\mathbf1$ has every entry equal to one. For $n\ge2$, positivity
+off the diagonal gives $\lambda>0$ and $v>0$ by Perron--Frobenius.
+The Problem in \cite[\S2.3, p.~6]{D} reads
+\begin{quote}
+\textquotedblleft Let $G$ be a graph on $n$ vertices with distance matrix $D$.
+Let $v$ be the top eigenvector of $D$ with unit $L^2$ norm. If $G$ has
+diameter $d$ then,
+\[
+ \frac{\langle v,\mathbf1\rangle}{n}\ge\frac1{\sqrt2}(1+f(d)),
+\]
+for some $f$ such that $f(d)\to0$ as $d\to\infty$.\textquotedblright
+\end{quote}
+No single such function works. On the path of order $d+1$, Cauchy--Schwarz
+gives $S/n\le1/\sqrt{d+1}$. For all sufficiently large $d$ this is at most
+$1/4$, whereas $f(d)>-1/2$ forces the proposed lower bound above $1/4$.
+
+Theorems 10 and 11 of \cite[p.~5]{D} use the cosine $S/\sqrt n$.
+Steinerberger \cite[Theorem, p.~2]{S} bounds it below by $1/\sqrt2$ for
+finite metric spaces. Dudarov et al.\ show that comets approach this limit
+and give $4/(3\sqrt2)$ as a lower bound at diameter two. The baseline
+already allows $f=0$ for the cosine. We seek the best positive correction.
+
+\begin{theorem}\label{sharp}
+For each integer $d\ge1$, let $T_d$ be the infimum of
+$2\langle v,\mathbf1\rangle^2/n-1$ over all finite connected simple
+graphs of diameter $d$, where $n$ is the order, $\mathbf1$ is the vector
+of ones and $v$ is the positive unit Perron vector of the distance matrix.
+Then $\lim_{d\to\infty}\sqrt d\,T_d=\sqrt3$.
+\end{theorem}
+
+Thus the largest correction in $S/\sqrt n\ge(1+f(d))/\sqrt2$ at
+each $d\ge1$ is $\sqrt{1+T_d}-1\sim\sqrt3/(2\sqrt d)$, by continuity
+and rationalization. We first give explicit bounds for finite $d$.
+
+\newpage
+\section{Reflection and comets}
+\begin{proposition}\label{main}
+Let $S$ be the sum of the positive unit Perron vector of the distance
+matrix of a metric space of $n\ge2$ points with distances in $[1,d]$ off the diagonal. Then
+\begin{equation}\label{estimate}
+ \frac{2S^2}{n}-1\ \ge\
+ \sqrt{\frac1n+\frac{n-1}{nd}}\ \ge\ \frac1{\sqrt d}.
+\end{equation}
+For each integer $d\ge3$ some finite connected simple graph of diameter $d$ has
+$2S^2/n-1\le (2+\sqrt3)/\sqrt{d-1}$.
+\end{proposition}
+\begin{proof}
+Let $D$ denote this matrix, $v$ its positive unit Perron vector and
+$\lambda$ the corresponding eigenvalue.
+Fix a vertex $i$. As in Steinerberger's proof \cite[\S2.2, p.~6]{S},
+the triangle inequality gives
+\[
+  \lambda=v^{\mathsf T}Dv
+  \le \sum_{j,k} v_j(D_{ji}+D_{ik})v_k
+  =2S(Dv)_i=2S\lambda v_i.
+\]
+Consequently the reflection $w=2Sv-\mathbf1$ of $\mathbf1$ across
+the line spanned by $v$ has nonnegative coordinates. It satisfies
+\[
+ \|w\|_2^2=n,\qquad \langle w,\mathbf1\rangle=2S^2-n,\qquad
+ w^{\mathsf T}Dw=\mathbf1^{\mathsf T}D\mathbf1 .
+\]
+Indeed, $\mathbf1=Sv+u$ and $w=Sv-u$ with $u\perp v$.
+The mixed term vanishes because $v^{\mathsf T}Du=\lambda v^{\mathsf T}u=0$.
+
+Now use the lower distance bound on $\mathbf1$ and the upper one on $w$.
+The diagonal contributes zero, so
+\[
+ n(n-1)\le\mathbf1^{\mathsf T}D\mathbf1=w^{\mathsf T}Dw
+ \le d\sum_{i\ne j}w_iw_j=d\big((2S^2-n)^2-n\big).
+\]
+Taking the nonnegative root gives \eqref{estimate}. 
+Equality in the first inequality of \eqref{estimate} requires all distances
+between distinct points to be one, and then $v=\mathbf1/\sqrt n$ forces $d=1$.
+Conversely, $d=1$ gives equality.
+
+For the upper bound put $m=d-1\ge2$. Join a vertex of a clique on $m^2$
+vertices by one edge to the first vertex of an $m$-vertex path, as in
+\cite[Definition~9 and Theorem~10, p.~5]{D}. The last path vertex is
+$m+1$ steps from each clique vertex except the attachment vertex, and no pair is farther apart. We use the block decomposition
+of \cite[\S5, p.~9]{D} to give a rate for their limit.
+In clique and path coordinates write
+\[
+ D=\begin{pmatrix}A&B\\ B^{\mathsf T}&C\end{pmatrix},
+ \qquad v=\binom{x}{y},\qquad a=\|x\|_2,\quad b=\|y\|_2.
+\]
+Column $j$ of $B$ has every entry at least $j$. Set
+$z=(1,\ldots,m)^{\mathsf T}$ and $h=\mathbf1_{m^2}/m$.
+The Rayleigh quotient at $(h,z/\|z\|_2)$, of squared norm two, gives
+\[
+ \lambda\ge h^{\mathsf T}Bz/\|z\|_2\ge m\|z\|_2
+ \ge m^{5/2}/\sqrt3 ,
+\]
+using $\sum_{j=1}^m j^2\ge m^3/3$. Taking inner products of the two block
+equations with $x$ and $y$ and subtracting cancels the cross terms. Thus
+\[
+ \lambda(a^2-b^2)=x^{\mathsf T}Ax-y^{\mathsf T}Cy
+ \le (m^2-1)a^2\le m^2,
+\]
+since $A$ has ones off the diagonal and $y,C$ are entrywise nonnegative.
+Finally $S\le ma+\sqrt m\,b$ by Cauchy--Schwarz. With $a^2+b^2=1$,
+\[
+ \frac{2S^2}{m^2+m}-1
+ \le\frac{m-1}{m+1}(a^2-b^2)+\frac{4\sqrt m}{m+1}ab
+ \le\frac{\sqrt3+2}{\sqrt m}.
+\]
+\end{proof}
+
+\newpage
+\section{Brooms and the lower bound}
+\begin{corollary}
+For $m\ge2$, attach a path of $m$ new vertices by one end to the center
+of a star of order $m^2$. For the sum $S$ of the positive unit Perron
+vector of its distance matrix, with $n=m^2+m$,
+\[
+ (m+1)^{-1/2}\le 2S^2/n-1\le (2+2\sqrt3)/\sqrt m.
+\]
+\end{corollary}
+\begin{proof}
+This is Steinerberger's broom \cite[p.~3]{S}. The diameter is $m+1$.
+In the preceding argument the cross distances are unchanged, and
+$x^{\mathsf T}Ax\le2(\sum_i x_i)^2\le2m^2a^2$ replaces the clique estimate.
+The same subtraction and Cauchy--Schwarz give the upper bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{sharp}]
+\emph{Lower bound.}
+Consider any sequence with $d\to\infty$ along which
+$t=2S^2/n-1=O(d^{-1/2})$. It suffices to bound the lower limit
+of $\sqrt d\,t$ on such sequences, since graphs can approximate each
+infimum within $1/d$. Write $L=\lambda/n$ and use $\mathbb E$ for
+uniform averages over independent vertex indices, including repeated indices.
+For the reflected vector $w=2Sv-\mathbf1$ we have
+\[
+ w\ge0,\quad \mathbb E w=t,\quad \mathbb E w^2=1,\quad
+ \mathbb E_j D_{ij}(1+w_j)=L(1+w_i).
+\]
+For fixed $i$ the average slack in the triangle inequality satisfies
+\begin{equation}\label{slack}
+ 2L(1+t)w_i=\mathbb E_{j,k}
+ (D_{ij}+D_{ik}-D_{jk})(1+w_j)(1+w_k).
+\end{equation}
+Indeed, the subtracted term is $L\mathbb E(1+w)^2=2L(1+t)$.
+This identity retains the slack in Steinerberger's coordinate bound
+\cite[\S2.2, p.~6]{S}.
+
+Let $A=\{i:w_i>d^{1/4}\}$, $B=V\setminus A$ and put
+$p=|A|/n$, $b=1-p$, $m=\mathbb E[w\,\mathbf1_A]$, where subscripts on
+$\mathbf1$ denote indicators. Then $p\le t/d^{1/4}=o(d^{-1/2})$ and
+$\mathbb E[w^2\mathbf1_B]\le d^{1/4}t=o(1)$.
+Thus almost all the squared norm lies on $A$.
+Define $H=\mathbb E_{i,j}\mathbf1_B(i)D_{ij}w_j\mathbf1_A(j)$.
+Averaging \eqref{slack} over $i$ with weight $\mathbf1_B(i)$ gives
+\begin{equation}\label{split}
+ 2L(1+t)(t-m)\ge b^2(b-1/n)+\max\{0,2mH-bdm^2\}.
+\end{equation}
+For $i,j,k\in B$, retain weight one. By symmetry the three distance
+terms then sum in expectation to one distance term, at least
+$b^2(b-1/n)$ since distinct vertices have distance at least one.
+For $i\in B$ and $j,k\in A$, retain weight $w_jw_k$. Each positive
+term gives $mH$ and the subtraction costs at most $bdm^2$.
+Each omitted contribution is nonnegative.
+
+Since $n\ge d+1$, the first term of \eqref{split} forces
+$L\ge c\sqrt d$ for some $c>0$ along the sequence. On the other hand,
+\[
+ dm\ge H\ge L\,\mathbb E[w(1+w)\mathbf1_A]-dt^2-dpm
+       =L(1+o(1)).
+\]
+Indeed, multiply the eigenvector equation by $w_i\mathbf1_A(i)$
+and average. Removing the term containing $w_iw_j$ costs at most $dt^2$,
+and removing the remaining pairs in $A\times A$ costs at most $dpm$.
+Both costs are bounded. In particular $L=O(\sqrt d)$.
+
+Pass to a subsequence realizing the lower limit on which
+$L/\sqrt d\to x>0$ and $m\sqrt d\to y$. We have $y\ge x$, so
+\[
+ \liminf\sqrt d\,t\ge y+\frac{1+\max\{0,2xy-y^2\}}{2x}
+ \ge \frac{1}{2x}+\frac{3x}{2}\ge\sqrt3.
+\]
+For $x\le y\le2x$ the expression $2y-y^2/(2x)$ increases from $3x/2$,
+and for $y\ge2x$ the term $y$ alone exceeds $3x/2$.
+
+\newpage
+\emph{Upper bound.}
+Equality in the last minimization requires $x=1/\sqrt3$ and $y=x$.
+This suggests putting a fraction about $1/(3d)$ of the vertices
+far from a clique and far from one another. To keep the connecting
+paths negligible we group the distant vertices into sets of leaves.
+For $d\ge4$ set $r=\lfloor d/2\rfloor$, $a=3d$ and $k=d$.
+For an integer $h\ge1$ start with a clique on $akh+1$ vertices.
+Join one distinguished vertex by a path of length $d-r-1$ to a hub.
+From the hub run $k$ internally disjoint paths of length $r-1$ to
+distinct new endpoints, and attach $h$ leaves to each endpoint.
+All vertices added along different paths are distinct except at their
+specified junctions. Every ordinary clique vertex is at distance $d$
+from every leaf. The leaves on different branches are at distance $2r\le d$,
+and those on the same branch are at distance two. Internal vertices lie
+on the indicated paths, so the diameter is $d$.
+
+Fix $d$ and let $h\to\infty$. By symmetry the Perron vector is constant
+on the $akh$ ordinary clique vertices and on the $kh$ leaves.
+Use their normalized indicators as the first two basis vectors and
+individual coordinate vectors on all remaining vertices. The span
+contains the Perron vector. The compression of $D/(kh)$ tends to
+\[
+ M\oplus0,\qquad
+ M=\begin{pmatrix}a&d\sqrt a\\ d\sqrt a&c_d\end{pmatrix},
+ \qquad c_d=\frac{2+2r(k-1)}k.
+\]
+Indeed the two diagonal entries are $(akh-1)/(kh)$ and
+$[2(h-1)+2rh(k-1)]/(kh)$. The remaining vertices are fixed in number,
+and entries touching them are $O_d(h^{-1/2})$.
+The compressed unit constant vector tends to
+$(\sqrt a,1,0,\ldots,0)^{\mathsf T}/\sqrt{a+1}$.
+The largest eigenvalue of $M$ is simple and positive, so the top
+unit eigenvectors with nonnegative entries converge by compactness
+and the Rayleigh principle.
+
+For the unit top eigenvector $u$ of $M$,
+$2uu^{\mathsf T}-I=(2M-(a+c_d)I)/\sqrt{(a-c_d)^2+4d^2a}$,
+as both sides act by $1$ and $-1$ on the two eigenlines.
+Evaluating at the limiting constant vector gives
+\[
+ T_d\le\lim_{h\to\infty}t
+ =\frac{(a-1)(a-c_d)+4da}{(a+1)\sqrt{(a-c_d)^2+4d^2a}}.
+\]
+Since $c_d/d\to1$ and $a=3d$, the numerator is asymptotic to $18d^2$
+and the denominator to $6\sqrt3\,d^{5/2}$. This proves the upper bound.
+\end{proof}
+
+\newpage
+\section{Typical graphs}
+Steinerberger's Problem~2 \cite[p.~3]{S} asks how close the cosine is to
+one for most graphs. For the uniform distribution on labelled connected
+graphs, a variation of the row bounds in \cite[\S6, p.~12]{D} gives
+a quantitative answer.
+
+\begin{proposition}
+For a finite connected simple graph of order $n$ and diameter at most
+two, let $S$ be the sum of the positive unit Perron vector of its
+distance matrix. Let $\Delta$ be the difference
+between the maximum and minimum degrees. Then
+\[
+ 0\le 1-S/\sqrt n\le \left(\frac{\Delta}{n-\Delta}\right)^2.
+\]
+In particular, for a uniformly chosen connected labelled graph on $n$
+vertices, $1-S/\sqrt n=O(\log n/n)$ with probability tending to one.
+\end{proposition}
+\begin{proof}
+Write $r_i$ for the number of other vertices nonadjacent to $i$ (write $j\not\sim i$ for nonadjacency),
+and $l=\min_i v_i$, $L=\max_i v_i$. Then
+$(\lambda+1)v_i=S+\sum_{j\ne i,\,j\not\sim i}v_j$.
+Evaluation at a minimum and a maximum gives
+\[
+ (\lambda+1-r_{\min})l\ge S,\qquad
+ (\lambda+1-r_{\max})L\le S .
+\]
+Since $S\ge nl$ and $r_{\max}-r_{\min}=\Delta$, division yields
+$L/l\le 1+\Delta/(n-\Delta)$. Hence
+$1-S^2/n=\sum_i(v_i-S/n)^2\le n(L-l)^2$.
+Now use $nl^2\le1$ and $0\le S/\sqrt n\le1$.
+
+Choose each possible edge independently with probability $1/2$.
+The probability that some pair has no common neighbor is at most
+$\binom n2(3/4)^{n-2}$. Each degree $X$ has mean $(n-1)/2$ and
+$\mathbb E e^{t(X-\mathbb EX)}=\cosh(t/2)^{n-1}\le e^{(n-1)t^2/8}$
+by the power series. Markov's inequality with $t=\pm4u/(n-1)$ gives
+$\Pr(|X-\mathbb EX|\ge u)\le2e^{-2u^2/(n-1)}$ for $u>0$, $n\ge2$.
+Taking $u=\sqrt{n\log n}$ and summing over vertices shows that
+$\Delta\le2u$ with probability tending to one. The same holds jointly
+with diameter at most two. Connectivity thus has probability tending
+to one, and conditioning on it gives the stated uniform law.
+\end{proof}
+
+\paragraph{Formal scope.}\begingroup\small\raggedright
+In \href{https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/PrintedNormalization.lean}{\texttt{PrintedNormalization.lean}},
+\texttt{result} refutes the printed bound for connected graphs of positive diameter and every real correction tending to zero.
+In \href{https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/CoordinateBounds.lean}{\texttt{CoordinateBounds.lean}},
+\texttt{sq\_sum\_lower\_bound} gives $2dS^2\ge(d+1)n+d-1$ for the metrics
+of Proposition~2. In \href{https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/GraphEstimate.lean}{\texttt{GraphEstimate.lean}},
+\texttt{distance\_eigenvector\_sq\_sum\_lower\_bound} specializes this to graphs.
+The theorem \texttt{distance\_eigenvector\_positive\_vanishing\_correction}
+there gives the correction $\sqrt{1+1/d}-1$ for $d>0$ and equality for $d=0$
+with correction $\sqrt2-1$. Theorem~1, Proposition~2, Corollary~3 and Proposition~4 have written proofs here.
+
+\par\endgroup
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{D} W. Dudarov, N. Feinberg, R. Guo, A. Goh, A. Ottolini, A. Stepin,
+R. Tripathi and J. Zhang, \emph{On the image of graph distance matrices},
+\href{https://arxiv.org/abs/2307.04740v1}{arXiv:2307.04740v1} (2023).
+\bibitem{S} S. Steinerberger, \emph{The first eigenvector of a distance matrix
+is nearly constant}, \href{https://arxiv.org/abs/2205.15920v2}{arXiv:2205.15920v2} (2022).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

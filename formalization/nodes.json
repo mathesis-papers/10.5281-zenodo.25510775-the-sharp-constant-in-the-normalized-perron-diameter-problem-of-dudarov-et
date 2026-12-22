@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:dudarov-et-al-2023-perron-diameter-normalization:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "5632aaa476b7ed9ff6e633803fd279c6d14da78a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/PrintedNormalization.lean"
+      },
+      "lineage": "collected:dudarov-et-al-2023-perron-diameter-normalization:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dudarov-et-al-2023-perron-diameter-normalization",
+      "scope": "in_scope",
+      "statement": "For each integer $d\\ge1$, let $T_d$ be the infimum of\n$2\\langle v,\\mathbf1\\rangle^2/n-1$ over all finite connected simple\ngraphs of diameter $d$, where $n$ is the order, $\\mathbf1$ is the vector\nof ones and $v$ is the positive unit Perron vector of the distance matrix.\nThen $\\lim_{d\\to\\infty}\\sqrt d\\,T_d=\\sqrt3$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The sharp constant in the normalized Perron diameter problem of Dudarov et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "dudarov-et-al-2023-perron-diameter-normalization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:dudarov-et-al-2023-perron-diameter-normalization:1:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "5632aaa476b7ed9ff6e633803fd279c6d14da78a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/PrintedNormalization.lean"
+      },
+      "lineage": "collected:dudarov-et-al-2023-perron-diameter-normalization:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dudarov-et-al-2023-perron-diameter-normalization",
+      "scope": "in_scope",
+      "statement": "Let $S$ be the sum of the positive unit Perron vector of the distance\nmatrix of a metric space of $n\\ge2$ points with distances in $[1,d]$ off the diagonal. Then\n\\begin{equation}\n \\frac{2S^2}{n}-1\\ \\ge\\\n \\sqrt{\\frac1n+\\frac{n-1}{nd}}\\ \\ge\\ \\frac1{\\sqrt d}.\n\\end{equation}\nFor each integer $d\\ge3$ some finite connected simple graph of diameter $d$ has\n$2S^2/n-1\\le (2+\\sqrt3)/\\sqrt{d-1}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The sharp constant in the normalized Perron diameter problem of Dudarov et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "dudarov-et-al-2023-perron-diameter-normalization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:dudarov-et-al-2023-perron-diameter-normalization:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "5632aaa476b7ed9ff6e633803fd279c6d14da78a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/PrintedNormalization.lean"
+      },
+      "lineage": "collected:dudarov-et-al-2023-perron-diameter-normalization:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dudarov-et-al-2023-perron-diameter-normalization",
+      "scope": "in_scope",
+      "statement": "For $m\\ge2$, attach a path of $m$ new vertices by one end to the center\nof a star of order $m^2$. For the sum $S$ of the positive unit Perron\nvector of its distance matrix, with $n=m^2+m$,\n\\[\n (m+1)^{-1/2}\\le 2S^2/n-1\\le (2+2\\sqrt3)/\\sqrt m.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The sharp constant in the normalized Perron diameter problem of Dudarov et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "dudarov-et-al-2023-perron-diameter-normalization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:dudarov-et-al-2023-perron-diameter-normalization:1:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "5632aaa476b7ed9ff6e633803fd279c6d14da78a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5632aaa476b7ed9ff6e633803fd279c6d14da78a/D5/S3/Combinatorics/SpectralGraph/PerronDiameter/PrintedNormalization.lean"
+      },
+      "lineage": "collected:dudarov-et-al-2023-perron-diameter-normalization:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dudarov-et-al-2023-perron-diameter-normalization",
+      "scope": "in_scope",
+      "statement": "For a finite connected simple graph of order $n$ and diameter at most\ntwo, let $S$ be the sum of the positive unit Perron vector of its\ndistance matrix. Let $\\Delta$ be the difference\nbetween the maximum and minimum degrees. Then\n\\[\n 0\\le 1-S/\\sqrt n\\le \\left(\\frac{\\Delta}{n-\\Delta}\\right)^2.\n\\]\nIn particular, for a uniformly chosen connected labelled graph on $n$\nvertices, $1-S/\\sqrt n=O(\\log n/n)$ with probability tending to one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The sharp constant in the normalized Perron diameter problem of Dudarov et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "dudarov-et-al-2023-perron-diameter-normalization"
+    }
+  ]
+}

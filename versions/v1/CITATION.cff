@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "The sharp constant in the normalized Perron diameter problem of Dudarov et al."
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-22"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/dudarov-et-al-2023-perron-diameter-normalization?version=1"
+license: "CC-BY-4.0"

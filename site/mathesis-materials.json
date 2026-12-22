@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "dudarov-et-al-2023-perron-diameter-normalization"
+}
